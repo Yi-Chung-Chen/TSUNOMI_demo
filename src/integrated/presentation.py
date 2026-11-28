@@ -153,10 +153,10 @@ class DemoRenderer:
             colour,marker = (CYAN,DRONE) if is_drone else (GREEN,visual.PLANE)
             history,=self.ax.plot([],[],color=colour,lw=3 if is_drone else 2,animated=True,
                 path_effects=[pe.Stroke(linewidth=5,foreground=BG),pe.Normal()])
-            future,=self.ax.plot([],[],color=AMBER if is_drone else GREEN,lw=2.8 if is_drone else 1.5,
+            future,=self.ax.plot([],[],color=colour,lw=2.8 if is_drone else 1.5,
                 ls=(0,(6,4)),alpha=1 if is_drone else .65,animated=True)
             icon,=self.ax.plot([],[],marker=marker,ms=24,mfc=colour,mec=BG,mew=1,ls='',animated=True)
-            endpoint,=self.ax.plot([],[],marker='D',ms=7,mfc=AMBER if is_drone else GREEN,mec=BG,ls='',animated=True)
+            endpoint,=self.ax.plot([],[],marker='D',ms=7,mfc=colour,mec=BG,ls='',animated=True)
             text=self.ax.text(0,0,label,color=TEXT,fontsize=10,animated=True,
                 bbox=dict(fc=BG,ec=colour,pad=2))
             box=Rectangle((0,0),1,1,fill=False,edgecolor=ORANGE,lw=2.5,animated=True,visible=False)
