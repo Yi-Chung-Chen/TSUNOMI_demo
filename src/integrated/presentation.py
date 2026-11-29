@@ -150,7 +150,7 @@ class DemoRenderer:
         self.drone_agents = data.get('drone_agents', (0,))
         for agent,label in enumerate(self.object_labels):
             is_drone = agent in self.drone_agents
-            colour,marker = (CYAN,DRONE) if is_drone else (GREEN,visual.PLANE)
+            colour,marker = (CYAN,visual.PLANE) if is_drone else (GREEN,visual.PLANE)
             history,=self.ax.plot([],[],color=colour,lw=3 if is_drone else 2,animated=True,
                 path_effects=[pe.Stroke(linewidth=5,foreground=BG),pe.Normal()])
             future,=self.ax.plot([],[],color=colour,lw=2.8 if is_drone else 1.5,
