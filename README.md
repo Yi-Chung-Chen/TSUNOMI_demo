@@ -1,5 +1,7 @@
 # sygard-motion
 
+> **Release Repository**: The clean TSUNOMI / ONR delivery snapshot (with bundled pretrained assets and example scene) is maintained at [inouye-lab/sygard-motion](https://github.com/inouye-lab/sygard-motion). This repository retains the full development history.
+
 Online airspace anomaly detection, autoregressive multi-agent trajectory forecasting, and pre-entry threat inference for Chicago O'Hare International Airport (KORD), developed under the TSUNOMI program.
 
 ## Overview
