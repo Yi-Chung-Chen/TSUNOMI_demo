@@ -1,11 +1,16 @@
-# Existing catk environment; only pytest installation approved.
-pytest>=8,<9
+# Python 3.11+ dependencies for sygard-motion
+# System requirement for MP4 demo export: ffmpeg
 torch==2.4.1
 lightning==2.4.0
 torch-geometric==2.7.0
 hydra-core==1.3.2
+omegaconf
+pyyaml
 numpy
 scipy
 matplotlib
-wandb
+pillow
+requests
 rich
+wandb
+pytest>=8,<9
